@@ -1,7 +1,7 @@
 // Se usan los mismos bytes tanto en la entrega autónoma como en GitHub Pages.
 // Ningún script secundario necesita resolver rutas desde un worker blob.
 function detectorLocal(){
- let motor=null,cerrado=false
+ let motor=null,cerrado=false,marca=-1
  return {
   async abrir(datos,canvas){
    self.Module={wasmBinary:new Uint8Array(datos.wasm)}
@@ -13,7 +13,11 @@ function detectorLocal(){
     if(cerrado){motor.close();motor=null}
    }finally{self.Module=undefined}
   },
-  procesar(imagen,t){return motor.detectForVideo(imagen,t).landmarks[0]||null},
+  procesar(imagen,t){
+   // Un callback de animación pendiente puede ser anterior al fotograma de prueba.
+   marca=Math.max(marca+1,t)
+   return motor.detectForVideo(imagen,marca).landmarks[0]||null
+  },
   cerrar(){cerrado=true;motor?.close();motor=null}
  }
 }

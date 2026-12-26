@@ -31,3 +31,17 @@ async function caso(nombre){
  console.log(nombre,'OK')
 }
 ;(async()=>{for(let c of ['normal','autoplay','list','denied','policy','busy'])await caso(c)})()
+
+async function verificarTiempos(){
+ const sample=[]
+ const self={TuristeaVision:{HandLandmarker:{async createFromOptions(){return {
+  detectForVideo(imagen,t){sample.push(t);return {landmarks:[]}},close(){}
+ }}}}}
+ const detector=new Function('self',src.slice(0,src.indexOf('function tareaLocal'))+'return detectorLocal()')(self)
+ await detector.abrir({wasm:new ArrayBuffer(1),modelo:new ArrayBuffer(1)})
+ for(const t of [5956.3,5617.4,5956.3,6100,6100])detector.procesar({},t)
+ detector.cerrar()
+ assert.ok(sample.every((v,i)=>!i||v>sample[i-1]))
+ console.log('Orden de fotogramas al iniciar la cámara OK')
+}
+verificarTiempos()
