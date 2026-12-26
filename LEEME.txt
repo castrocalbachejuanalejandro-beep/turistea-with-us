@@ -1,0 +1,66 @@
+TURISTEA WITH US  /  FUERA DEL MARCO
+Versión 18. Maqueta local de estudio. La altitud es una escala narrativa y las conexiones son ilustrativas. Desplázate con la rueda, el panel táctil o las flechas. Desliza el puntero sobre nombres y proyectos. Arrastra el planeta. Al llegar a la Tierra, pulsa la flecha de Otra vuelta o espera un segundo y sigue bajando con la rueda. Matrix aparece en las escenas 3D al retroceder, con una espera de 0,52 s desde que se confirma el cambio de sentido. Al volver a avanzar empieza a salir tras 0,32 s. La cápsula roja junto al espejo activa un pulso de unos tres segundos al pulsarla o al terminar su aviso visible. Con movimiento reducido solo se activa manualmente. Esc desactiva el efecto. Cada vuelta cambia la comida y el cuaderno. El botón circular junto al menú cambia entre día y noche.
+Empezar un proyecto abre un panel local. Abre un borrador en la aplicación de correo para turisteawithus@gmail.com. También puedes copiar el texto. No se envía a un servidor. El menú salta a siete puntos del recorrido. Los enlaces de muestra siguen siendo visuales. El portafolio y los nombres son referencias temporales, ajenos a Turistea. Sustituir imágenes y datos de terceros o gestionar sus permisos antes de publicar.
+
+Para abrir la entrega autónoma, usa Turistea-Orbita-v18.html en un navegador reciente con aceleración gráfica. Si trabajas con el código fuente, descomprime el ZIP y sirve la carpeta de index.html con un servidor estático. Con Python instalado, ejecuta python -m http.server 8000 --bind 127.0.0.1 dentro de esa carpeta y abre http://127.0.0.1:8000/
+Las opciones de servicios y los rangos de presupuesto del formulario son sugerencias editables en app.js. El enlace de correo requiere una aplicación configurada para mailto. El efecto de lente usa filtros SVG de fondo y puede variar según el navegador.
+Para revisar una toma fija en desarrollo añade ?test#8.52 a la URL. Prueba 9.2 para el plano de la sala, 10.24 para el cuaderno, 12.4 para el espejo, 14.34 y 14.59 para el giro, 17.7 para la cápsula roja, 24.2 para los proyectos, 30.5 para el estudio, 31.9 para la iglesia, 33.12 para la plaza, 35.2 para las miniaturas, 35.43 y 35.55 para el brillo del título o 38.3 para el planeta. Prueba ?test&vuelta=2#10.24 y ?test&vuelta=3#10.24 para las demás libretas. Retira el parámetro para recuperar el desplazamiento normal.
+
+Referencia de diseño y recorrido https://www.faveinc.com/es
+Equipo https://www.faveinc.com/notion/images/index/notion_fave-team-1280.webp
+p1.webp  https://www.faveinc.com/images/projects/projects_preview-fave1.webp
+p2.webp  https://www.faveinc.com/images/projects/projects_preview-kakao-ai-sail.webp
+p3.webp  https://www.faveinc.com/images/projects/projects_preview-amex-germany.webp
+p4.webp  https://www.faveinc.com/images/projects/projects_preview-fila-speedtempo.webp
+p5.webp  https://www.faveinc.com/images/projects/projects_preview-smartkeeper.webp
+p6.webp  https://www.faveinc.com/images/projects/projects_preview-lumen-backbone.webp
+p7.webp  https://www.faveinc.com/images/projects/projects_preview-kakaoimpact_aicon.webp
+p8.webp  https://www.faveinc.com/images/projects/projects_preview-beatxframe.webp
+p9.webp  https://www.faveinc.com/images/projects/projects_preview-lxtrendship.webp
+p10.webp  https://www.faveinc.com/images/projects/projects_preview-joguman.webp
+p11.webp  https://www.faveinc.com/images/projects/projects_preview-drimage.webp
+p12.webp  https://www.faveinc.com/images/projects/projects_preview-naevisofficial.webp
+p13.webp  https://www.faveinc.com/images/projects/projects_preview-hanwhaocean.webp
+p14.webp  https://www.faveinc.com/images/projects/projects_preview-astra.webp
+p15.webp  https://www.faveinc.com/images/projects/projects_preview-eastpole.webp
+p16.webp  https://www.faveinc.com/images/projects/projects_preview-spacehub.webp
+p17.webp  https://www.faveinc.com/images/projects/projects_preview-semiconductor.webp
+p18.webp  https://www.faveinc.com/images/projects/projects_preview-galaxy-z-flip4.webp
+Logotipo aportado por Turistea. Modelado y secuencias de cámara en app.js.
+Geometrías Three.js y RoundedBoxGeometry bajo licencia MIT https://threejs.org/
+Textura de ladrillo CC0 https://polyhaven.com/a/red_brick_03
+Tierra Natural Earth, dominio público https://www.naturalearthdata.com/
+Instrument Serif, Geist y Geist Mono (OFL), versiones locales de Google Fonts.
+Para editar la versión con archivos separados, iniciar un servidor estático en esta carpeta (por ejemplo python -m http.server 8020) y abrir http://localhost:8020 . No requiere compilación. El HTML independiente incluye sus propios recursos.
+
+
+Guía de proporciones y contraste de Turistea en color.html.
+
+Plaza Fundacional de Suba recreada a partir de los videos y las fotografías compartidas. Ubicación ficticia del estudio junto a la iglesia. La referencia de contacto se conserva. Los escenarios se interpretan a escala artística. Para entrar directamente al plano de la iglesia, añadir #plaza a la dirección web. La tabla ritmo en app.js controla el desplazamiento de cada tramo.
+
+El trazado redSuba comparte la posición de los carriles con los límites de las manzanas. La copia Turistea-Plaza-v18.html empieza en la toma aérea con tráfico activo. Cubiertas y fachadas se generan con una semilla estable. Los patios y calles de fondo son interpretaciones de las tomas aéreas.
+
+V18. En Turistea-Plaza-v18.html, el selector superior muestra la iglesia, los cruces y el entorno del parque. El desplazamiento retoma la cámara principal. Para ver el selector al editar, añadir data-plaza al elemento html. La iglesia, el colegio y las casonas son interpretaciones estilizadas de las grabaciones. Las fachadas sin una vista frontal completa, las pendientes y los patios son aproximados. En el plano frontal del estudio las carreras 90 y 91 circulan de derecha a izquierda, la 146C Bis baja y la 147 sube hasta el giro hacia la carrera 89. Las escaleras son peatonales. El modelo es ilustrativo.
+
+Comprobación opcional con Node.js desde la carpeta del proyecto. Ejecuta node verificar-trafico.cjs para evaluar 3.312 muestras, una cada 50 ms, durante 165,6 segundos. Compara rectángulos de vehículos, cajas de edificios generadas y límites conservadores de la plaza central. Para el giro se comprueban los ejes de la calzada y los del vehículo. Las cifras no cubren adornos, reflejos ni oclusiones de cámara.
+
+V18. El salón se conserva en planta baja. Turistea tiene cuatro pisos. La pendiente de las calles, las dos curvas y la manzana escolar al sur se estimaron visualmente. El selector de la copia Plaza permite comparar los desniveles. Las postales del menú se generan desde la escena o usan la imagen de equipo existente. Esc cierra el menú.
+
+V18. De las 32 vistas del selector, Desde la sala y Desde la puerta permiten contrastar el interior con el parque. Turistea muestra el letrero iluminado. Parque, Jardines, Palmas y Bogotá muestran los recorridos peatonales. Escaleras 147 y Giro a la 89 muestran el final de la subida. La prueba de tráfico comprueba los cinco sentidos por tramos, los giros y la exclusión del acceso peatonal. Las medidas son estimaciones visuales de los videos de referencia.
+
+V18. Subida 147, Subida 146C Bis y Perfil de Suba muestran la pendiente de las calles y los cruces planos. El desnivel es una estimación visual. Para verificar el relieve, Matrix y el tráfico, ejecuta node verificar-escena.cjs y node verificar-trafico.cjs desde la carpeta de fuentes.
+ 
+V18 · Carrera 90 y calle 146B
+Elige Manzana larga, Carrera 90, Muro del colegio, Descargue, Canastas o Calle 146B en la copia Plaza. El trazado y los volúmenes sin referencia directa son aproximaciones artísticas al recorrido. Las vías detrás del colegio se integraron al predio y el tráfico que las atravesaba pasó al siguiente eje continuo.
+
+Presentación por gestos
+En Windows con Node.js instalado en Program Files, haz doble clic en «Turistea V18 con cámara.cmd». Se abrirá Chrome o Edge en http://127.0.0.1:8056/?presentar y solo tendrás que pulsar Activar cámara y permitir el acceso. Conserva abierta la ventana de consola durante la presentación. Ciérrala al terminar. Para la vista de plaza, abre http://127.0.0.1:8056/plaza en el mismo navegador.
+Si entras desde la portada, pulsa la mano y elige Activar cámara. Usa un navegador reciente con cámara y WebAssembly SIMD. Cada persona concede permiso en su propio equipo. La cámara se apaga al salir, pulsar Esc o cambiar de pestaña. El procesamiento de los fotogramas es local, sin grabar, sin audio y sin subir imágenes. Solo se reconoce una mano a la vez.
+Para proyección, conecta la cámara al equipo que reproduce la página. Sitúala horizontal, encima o debajo de la proyección, dirigida hacia la persona y con las manos visibles. Evita el contraluz y los ángulos cenitales. La imagen del visor está en espejo. Mantén la palma abierta y de frente en las cuatro esquinas de tu alcance. Empieza arriba a la izquierda y sigue las indicaciones en sentido horario. Si cambias de lugar o de cámara, vuelve a calibrar.
+Mueve despacio la mano abierta para apuntar. Cuando el punto se ponga verde, cierra los dedos dejando el pulgar hacia arriba durante un instante. Para seleccionar de nuevo, abre la mano. En la vista Plaza el pulgar en el selector pasa a la siguiente toma. Para escribir o preparar correos usa el teclado y el ratón.
+Desliza el brazo en vertical con un movimiento decidido de palma abierta. Sube para avanzar y baja para volver. El desplazamiento sigue el movimiento y se detiene al parar. Para repetir el barrido, recoge la mano con el puño cerrado y ábrela en el punto de partida. Si se activa al señalar, cambia Barrido a Rápido. Si te cuesta activarlo elige Suave. Recorrido controla la distancia que viaja la página por gesto.
+El detector busca en regiones de la imagen para manos pequeñas. No hay una distancia máxima garantizada. Si la mano se pierde o el pulgar no se distingue, mejora la luz frontal o acércate. La cámara debe ver la mano completa.
+Para publicar sirve los archivos de esta carpeta en HTTPS con index.html al inicio. Usa application/wasm para .wasm y application/octet-stream para .task. Permite trabajadores locales blob: y el acceso a la cámara en el sitio. El HTML autónomo incluye modelo y motor. Si la vista previa no permite cámara, abre el HTML en Chrome o Edge. Para probar la lógica ejecuta node verificar-gestos.cjs.
+Motor MediaPipe Tasks Vision 0.10.22-rc.20250304, licencia Apache 2.0 en LICENSE-MediaPipe.txt. Modelo Hand Landmarker float16 v1 de Google, https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker/web_js
+La opción Probar detector procesa una imagen de prueba en tu navegador sin solicitar acceso a la cámara. Si falla el procesamiento en segundo plano, la página utiliza el modo compatible. Puedes usar ?presentar&compatible para seleccionarlo al abrir la página.
